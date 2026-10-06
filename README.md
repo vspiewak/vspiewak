@@ -19,7 +19,7 @@ Deep dives on [vspiewak.com](https://vspiewak.com) · [RSS](https://vspiewak.com
 * **2014** — [twitter-sentiment-analysis](https://github.com/vspiewak/twitter-sentiment-analysis) : Spark + Kibana, **105 ⭐**
 * **2015-2018** — speaker era : Devoxx FR ×2, Scala.IO, Codeurs en Seine
 * **2016-2023** — the billions era : [data platforms](https://vspiewak.com/from-kafka-on-prem-to-a-fully-managed-data-platform-on-google-cloud) at 3–4B events/year, then [tech lead across 5 teams](https://vspiewak.com/how-a-jvm-shop-became-a-go-shop)
-* **2024** — the Kubernetes year : CKAD · CKA · CKS in one month · [Temporal in core banking](https://vspiewak.com/how-a-bank-chose-temporal-automation-with-humans-inside)
+* **2024** — the Kubernetes year : [CKAD · CKA · CKS in one month](https://vspiewak.com/how-to-pass-the-kubernetes-exams-ckad-cka-cks-in-1-month/) · [Temporal in core banking](https://vspiewak.com/how-a-bank-chose-temporal-automation-with-humans-inside)
 * **2025-2026** — the fleet era ☝️ (you just read it)
 
 [![views](https://komarev.com/ghpvc/?username=vspiewak&style=flat&color=brightgreen&label=views&abbreviated=true)](https://github.com/vspiewak)
