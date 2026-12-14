@@ -4,10 +4,10 @@ I'm **Vincent**, **Principal Engineer** in Paris 🥐 🇫🇷
 
 My day job lives in a private org, so this profile looks quieter than reality. Meanwhile, at work :
 
-* 🏦 [helped a bank choose **Temporal** — JIRA as the workflow UI, **humans inside**](https://vspiewak.com/how-a-bank-chose-temporal-automation-with-humans-inside)
-* 🚚 [migrated **1,273 repositories** from Bitbucket to GitHub — full history, CI/CD included, **in under an hour**](https://vspiewak.com/migrating-1200-repos-from-bitbucket-to-github-in-under-an-hour)
-* 🤖 [built an auto-updater that opened **27,000+ pull requests** — 83% merged, humans decide](https://vspiewak.com/gh-auto-updater-mass-pull-requests-across-a-repo-fleet)
 * ☕ [migrated **75 services** from Spring Boot 2 to 3 with **AI agents** — tests first, on a paved road](https://vspiewak.com/how-we-migrated-75-spring-boot-services-with-ai-agents)
+* 🤖 [built an auto-updater that opened **27,000+ pull requests** — 83% merged, humans decide](https://vspiewak.com/gh-auto-updater-mass-pull-requests-across-a-repo-fleet)
+* 🚚 [migrated **1,273 repositories** from Bitbucket to GitHub — full history, CI/CD included, **in under an hour**](https://vspiewak.com/migrating-1200-repos-from-bitbucket-to-github-in-under-an-hour)
+* 🏦 [helped a bank choose **Temporal** — JIRA as the workflow UI, **humans inside**](https://vspiewak.com/how-a-bank-chose-temporal-automation-with-humans-inside)
 
 Deep dives on [vspiewak.com](https://vspiewak.com) · [RSS](https://vspiewak.com/rss.xml)
 
